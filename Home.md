@@ -1,2 +1,2 @@
-# documentação utilizada orientação dos desenvolvedore.
+# documentação utilizada orientação dos desenvolvedores.
 
